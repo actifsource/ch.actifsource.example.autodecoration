@@ -24,6 +24,10 @@ public class AutoDecorator extends DynamicResource implements IAutoDecorator {
     super(IAutoDecorator.TYPE_ID);
   }
   
+  public AutoDecorator(ch.actifsource.core.Resource resource) {
+    super(resource, IAutoDecorator.TYPE_ID);
+  }
+  
   public AutoDecorator(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IAutoDecorator.TYPE_ID);
   }
@@ -75,4 +79,4 @@ public class AutoDecorator extends DynamicResource implements IAutoDecorator {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,c19f0d0e-04e9-11ec-8a7a-8dff86d758ba,oDsW947zJPH+2X8NxIlTGmf0FM4=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,c19f0d0e-04e9-11ec-8a7a-8dff86d758ba,03+Xl178eEtmZb0JaerKDYuvWaU=] */

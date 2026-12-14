@@ -24,6 +24,10 @@ public class AutoDecorationRoot extends DynamicResource implements IAutoDecorati
     super(IAutoDecorationRoot.TYPE_ID);
   }
   
+  public AutoDecorationRoot(ch.actifsource.core.Resource resource) {
+    super(resource, IAutoDecorationRoot.TYPE_ID);
+  }
+  
   public AutoDecorationRoot(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IAutoDecorationRoot.TYPE_ID);
   }
@@ -138,4 +142,4 @@ public class AutoDecorationRoot extends DynamicResource implements IAutoDecorati
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,58de7deb-04e9-11ec-8a7a-8dff86d758ba,enpZ1g8bJ/K6dNRiuSA6p5syn6I=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,58de7deb-04e9-11ec-8a7a-8dff86d758ba,sBWmV5AdhUOJ4dVIfs2rNSocgV4=] */
